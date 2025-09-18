@@ -1,0 +1,214 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\10389\\source\\repos\\Zendesk_Dashboard\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A446640-2CA2-4F68-91B3-715F3FA2A070}|Zendesk_Dashboard\\Zendesk_Dashboard.csproj|c:\\users\\10389\\source\\repos\\zendesk_dashboard\\zendesk_dashboard\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A446640-2CA2-4F68-91B3-715F3FA2A070}|Zendesk_Dashboard\\Zendesk_Dashboard.csproj|solutionrelative:zendesk_dashboard\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A446640-2CA2-4F68-91B3-715F3FA2A070}|Zendesk_Dashboard\\Zendesk_Dashboard.csproj|c:\\users\\10389\\source\\repos\\zendesk_dashboard\\zendesk_dashboard\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A446640-2CA2-4F68-91B3-715F3FA2A070}|Zendesk_Dashboard\\Zendesk_Dashboard.csproj|solutionrelative:zendesk_dashboard\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A446640-2CA2-4F68-91B3-715F3FA2A070}|Zendesk_Dashboard\\Zendesk_Dashboard.csproj|c:\\users\\10389\\source\\repos\\zendesk_dashboard\\zendesk_dashboard\\zendesk_dashboard.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5A446640-2CA2-4F68-91B3-715F3FA2A070}|Zendesk_Dashboard\\Zendesk_Dashboard.csproj|solutionrelative:zendesk_dashboard\\zendesk_dashboard.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A446640-2CA2-4F68-91B3-715F3FA2A070}|Zendesk_Dashboard\\Zendesk_Dashboard.csproj|c:\\users\\10389\\source\\repos\\zendesk_dashboard\\zendesk_dashboard\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A446640-2CA2-4F68-91B3-715F3FA2A070}|Zendesk_Dashboard\\Zendesk_Dashboard.csproj|solutionrelative:zendesk_dashboard\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A446640-2CA2-4F68-91B3-715F3FA2A070}|Zendesk_Dashboard\\Zendesk_Dashboard.csproj|c:\\users\\10389\\source\\repos\\zendesk_dashboard\\zendesk_dashboard\\models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A446640-2CA2-4F68-91B3-715F3FA2A070}|Zendesk_Dashboard\\Zendesk_Dashboard.csproj|solutionrelative:zendesk_dashboard\\models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A446640-2CA2-4F68-91B3-715F3FA2A070}|Zendesk_Dashboard\\Zendesk_Dashboard.csproj|c:\\users\\10389\\source\\repos\\zendesk_dashboard\\zendesk_dashboard\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A446640-2CA2-4F68-91B3-715F3FA2A070}|Zendesk_Dashboard\\Zendesk_Dashboard.csproj|solutionrelative:zendesk_dashboard\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A446640-2CA2-4F68-91B3-715F3FA2A070}|Zendesk_Dashboard\\Zendesk_Dashboard.csproj|c:\\users\\10389\\source\\repos\\zendesk_dashboard\\zendesk_dashboard\\migrations\\20250912155735_migration1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A446640-2CA2-4F68-91B3-715F3FA2A070}|Zendesk_Dashboard\\Zendesk_Dashboard.csproj|solutionrelative:zendesk_dashboard\\migrations\\20250912155735_migration1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A446640-2CA2-4F68-91B3-715F3FA2A070}|Zendesk_Dashboard\\Zendesk_Dashboard.csproj|c:\\users\\10389\\source\\repos\\zendesk_dashboard\\zendesk_dashboard\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A446640-2CA2-4F68-91B3-715F3FA2A070}|Zendesk_Dashboard\\Zendesk_Dashboard.csproj|solutionrelative:zendesk_dashboard\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A446640-2CA2-4F68-91B3-715F3FA2A070}|Zendesk_Dashboard\\Zendesk_Dashboard.csproj|c:\\users\\10389\\source\\repos\\zendesk_dashboard\\zendesk_dashboard\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A446640-2CA2-4F68-91B3-715F3FA2A070}|Zendesk_Dashboard\\Zendesk_Dashboard.csproj|solutionrelative:zendesk_dashboard\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A446640-2CA2-4F68-91B3-715F3FA2A070}|Zendesk_Dashboard\\Zendesk_Dashboard.csproj|c:\\users\\10389\\source\\repos\\zendesk_dashboard\\zendesk_dashboard\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5A446640-2CA2-4F68-91B3-715F3FA2A070}|Zendesk_Dashboard\\Zendesk_Dashboard.csproj|solutionrelative:zendesk_dashboard\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A446640-2CA2-4F68-91B3-715F3FA2A070}|Zendesk_Dashboard\\Zendesk_Dashboard.csproj|c:\\users\\10389\\source\\repos\\zendesk_dashboard\\zendesk_dashboard\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5A446640-2CA2-4F68-91B3-715F3FA2A070}|Zendesk_Dashboard\\Zendesk_Dashboard.csproj|solutionrelative:zendesk_dashboard\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A446640-2CA2-4F68-91B3-715F3FA2A070}|Zendesk_Dashboard\\Zendesk_Dashboard.csproj|c:\\users\\10389\\source\\repos\\zendesk_dashboard\\zendesk_dashboard\\views\\dashboard\\index.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5A446640-2CA2-4F68-91B3-715F3FA2A070}|Zendesk_Dashboard\\Zendesk_Dashboard.csproj|solutionrelative:zendesk_dashboard\\views\\dashboard\\index.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\10389\\source\\repos\\Zendesk_Dashboard\\Zendesk_Dashboard\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Zendesk_Dashboard\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\10389\\source\\repos\\Zendesk_Dashboard\\Zendesk_Dashboard\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Zendesk_Dashboard\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-16T19:09:22.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\10389\\source\\repos\\Zendesk_Dashboard\\Zendesk_Dashboard\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Zendesk_Dashboard\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\10389\\source\\repos\\Zendesk_Dashboard\\Zendesk_Dashboard\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Zendesk_Dashboard\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T15:58:33.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20250912155735_migration1.cs",
+              "DocumentMoniker": "C:\\Users\\10389\\source\\repos\\Zendesk_Dashboard\\Zendesk_Dashboard\\Migrations\\20250912155735_migration1.cs",
+              "RelativeDocumentMoniker": "Zendesk_Dashboard\\Migrations\\20250912155735_migration1.cs",
+              "ToolTip": "C:\\Users\\10389\\source\\repos\\Zendesk_Dashboard\\Zendesk_Dashboard\\Migrations\\20250912155735_migration1.cs",
+              "RelativeToolTip": "Zendesk_Dashboard\\Migrations\\20250912155735_migration1.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T15:58:00.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\10389\\source\\repos\\Zendesk_Dashboard\\Zendesk_Dashboard\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Zendesk_Dashboard\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\10389\\source\\repos\\Zendesk_Dashboard\\Zendesk_Dashboard\\appsettings.Development.json",
+              "RelativeToolTip": "Zendesk_Dashboard\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-11T13:43:54.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Zendesk_Dashboard.csproj",
+              "DocumentMoniker": "C:\\Users\\10389\\source\\repos\\Zendesk_Dashboard\\Zendesk_Dashboard\\Zendesk_Dashboard.csproj",
+              "RelativeDocumentMoniker": "Zendesk_Dashboard\\Zendesk_Dashboard.csproj",
+              "ToolTip": "C:\\Users\\10389\\source\\repos\\Zendesk_Dashboard\\Zendesk_Dashboard\\Zendesk_Dashboard.csproj",
+              "RelativeToolTip": "Zendesk_Dashboard\\Zendesk_Dashboard.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-11T13:31:25.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\10389\\source\\repos\\Zendesk_Dashboard\\Zendesk_Dashboard\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "Zendesk_Dashboard\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\10389\\source\\repos\\Zendesk_Dashboard\\Zendesk_Dashboard\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "Zendesk_Dashboard\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T13:03:43.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\10389\\source\\repos\\Zendesk_Dashboard\\Zendesk_Dashboard\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Zendesk_Dashboard\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\10389\\source\\repos\\Zendesk_Dashboard\\Zendesk_Dashboard\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Zendesk_Dashboard\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T19:49:53.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\10389\\source\\repos\\Zendesk_Dashboard\\Zendesk_Dashboard\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Zendesk_Dashboard\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\10389\\source\\repos\\Zendesk_Dashboard\\Zendesk_Dashboard\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Zendesk_Dashboard\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBIAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T19:44:03.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\10389\\source\\repos\\Zendesk_Dashboard\\Zendesk_Dashboard\\Program.cs",
+              "RelativeDocumentMoniker": "Zendesk_Dashboard\\Program.cs",
+              "ToolTip": "C:\\Users\\10389\\source\\repos\\Zendesk_Dashboard\\Zendesk_Dashboard\\Program.cs",
+              "RelativeToolTip": "Zendesk_Dashboard\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T19:34:10.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\10389\\source\\repos\\Zendesk_Dashboard\\Zendesk_Dashboard\\appsettings.json",
+              "RelativeDocumentMoniker": "Zendesk_Dashboard\\appsettings.json",
+              "ToolTip": "C:\\Users\\10389\\source\\repos\\Zendesk_Dashboard\\Zendesk_Dashboard\\appsettings.json",
+              "RelativeToolTip": "Zendesk_Dashboard\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-09T14:35:46.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\10389\\source\\repos\\Zendesk_Dashboard\\Zendesk_Dashboard\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "Zendesk_Dashboard\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\10389\\source\\repos\\Zendesk_Dashboard\\Zendesk_Dashboard\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "Zendesk_Dashboard\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-09T12:40:16.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "C:\\Users\\10389\\source\\repos\\Zendesk_Dashboard\\Zendesk_Dashboard\\Models\\Ticket.cs",
+              "RelativeDocumentMoniker": "Zendesk_Dashboard\\Models\\Ticket.cs",
+              "ToolTip": "C:\\Users\\10389\\source\\repos\\Zendesk_Dashboard\\Zendesk_Dashboard\\Models\\Ticket.cs",
+              "RelativeToolTip": "Zendesk_Dashboard\\Models\\Ticket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T12:26:31.786Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+﻿@using Zendesk_Dashboard.Models;
+
+@{
+    var queryResults = Model as List<QueryResult>;
+    var groupedResults = Model as List<CompanyTicketCount>;
+    var statusClientResults = Model as List<StatusClientCount>;
+}
+
+<h2>Zendesk Dashboard</h2>
+<h2>Zendesk Ticket Count: @ViewBag.TicketCount</h2>
+
+<form action="@(Url.Action("RunQuery", "Dashboard"))" method="post">
+    <button type="submit" name="queryType" value="Button1">Overall view</button>
+    <button type="submit" name="queryType" value="Button2">Client overall count</button>
+    <button type="submit" name="queryType" value="Button3">staus count</button>
+</form>
+
+@if (queryResults != null && queryResults.Any())
+{
+    <h3>Overall Ticket View</h3>
+    <table class="table">
+        <thead>
+            <tr><th>ID</th><th>Status</th><th>Client Name</th></tr>
+        </thead>
+        <tbody>
+            @foreach (var item in queryResults)
+            {
+                <tr>
+                    <td>@item.ID</td>
+                    <td>@item.Status</td>
+                    <td>@item.Company_Name_Sortable</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else if (groupedResults != null && groupedResults.Any())
+{
+    <h3>Client-wise Ticket Count</h3>
+    <table class="table">
+        <thead>
+            <tr><th>Client Name</th><th>Total Tickets</th></tr>
+        </thead>
+        <tbody>
+            @foreach (var item in groupedResults)
+            {
+                <tr>
+                    <td>@item.ClientName</td>
+                    <td>@item.TotalCount</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else if (statusClientResults != null && statusClientResults.Any())
+{
+    <h3>Status-wise Ticket Count by Client</h3>
+    <table class="table">
+        <thead>
+            <tr><th>Client Name</th><th>Status</th><th>Ticket Count</th></tr>
+        </thead>
+        <tbody>
+            @foreach (var item in statusClientResults)
+            {
+                <tr>
+                    <td>@item.ClientName</td>
+                    <td>@item.Status</td>
+                    <td>@item.Scount</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else
+{
+    <p>No data available.</p>
+}
